@@ -19,9 +19,6 @@ Chunking naturally lends itself to spatially mapping *entities* in the world tha
 This makes filtering for nearby *entities* (collision detection and other interactions) faster.
 You can also group *chunks* into *regions*, and then tie the generation of large structures to these *regions*, to prevent them from generating on top of one another.
 
-<!-- I hope youtube links are fine -->
-Some engines also compress their *chunk* data at runtime, reducing memory usage. For example, the youtuber [tantan](https://youtu.be/ru_oz09Zo-s?t=654) has *chunks* that are 32 by 256 by 32, and their engine uses run-length encoding to compress the *voxels*. Compression like this is a tradeoff between memory usage and computation, because you essentially have to decompress a *chunk* every time you want to modify something.
-
 ## Code Example
 
 Let's implement chunking, shall we?
