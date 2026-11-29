@@ -13,7 +13,14 @@ The first and possibly most important step when dealing with voxels, is to divid
 
 ## Motivation
 
-{% todo_notice() %} Explain the reasoning behind chunking. {% end %}
+The main purpose of splitting up a world into *chunks*, is to be able to incrementally generate, load, and save the world to disk, especially in the case of infinite worlds.
+
+{% todo_notice() %} Explain how render distance relates to chunking. {% end %}
+
+Chunking naturally lends itself to spatially mapping *entities* in the world that are not attached to the *voxel* grid. 
+This makes filtering for nearby *entities* faster (e.g.: for collision detection or other interactions).
+
+{% todo_notice() %} Mention multithreaded chunk generation. {% end %}
 
 ## Code Example
 
@@ -99,7 +106,7 @@ chunk.set_from_world(x, y, z, voxel);
 var voxel = chunk.get_from_world(x, y, z);
 ```
 
-In all of the above code, you might have noticed that nearly all coordinate variables have prefixes: There is a [good reason for that](/wiki/coordinate-systems).
+In all of the above code, you might have noticed that nearly all coordinate variables have prefixes: There is a [good reason for this](/wiki/coordinate-systems).
 
 ## References
 
