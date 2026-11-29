@@ -15,9 +15,12 @@ The first and possibly most important step when dealing with voxels, is to divid
 
 The main purpose of splitting up a world into *chunks*, is to be able to incrementally generate, load, and save the world to disk, especially in the case of infinite worlds.
 
+{% todo_notice() %} Explain how render distance relates to chunking. {% end %}
+
 Chunking naturally lends itself to spatially mapping *entities* in the world that are not attached to the *voxel* grid. 
-This makes filtering for nearby *entities* (collision detection and other interactions) faster.
-You can also group *chunks* into *regions*, and then tie the generation of large structures to these *regions*, to prevent them from generating on top of one another.
+This makes filtering for nearby *entities* faster (e.g.: for collision detection or other interactions).
+
+{% todo_notice() %} Mention multithreaded chunk generation. {% end %}
 
 ## Code Example
 
