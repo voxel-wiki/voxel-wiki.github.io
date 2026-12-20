@@ -18,7 +18,7 @@ There are *many* surface extraction algorithms,
 with most falling into one of roughly two-ish families...
 
 **Smooth Voxels: Isosurfaces**[^swiftcoder]
-- [Marching Cubes](https://web.archive.org/web/20040913130505/http://kucg.korea.ac.kr/seminar/2001/src/PA-01-16.pdf)
+- [Marching Cubes](https://doi.org/10.1145/37402.37422)
 - [Extended Marching Cubes](https://web.archive.org/web/20081015145532/http://www.cse.ohio-state.edu/~wenger/publications/isomesh.pdf)
 - [Dual Marching Cubes](https://www.cs.rice.edu/~jwarren/papers/dmc.pdf)
 - [Cubical Marching Squares](https://www.csie.ntu.edu.tw/~cyy/publications/papers/Ho2005CMS.pdf)
